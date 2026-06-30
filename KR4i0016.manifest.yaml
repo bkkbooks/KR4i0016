@@ -1,0 +1,74 @@
+canonical_identifier: bkk:krp/KR4i0016/v1
+canonical_location: https://kanripo.org/bkk/KR4i0016/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 四六話
+  date: '2015-08-25 00:44:38.831391'
+  source:
+    repository: kanripo
+    path: KR4i0016
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR4i0016_000.yaml, hash: 'sha256:d7e593043e9a6fec4298cfe70ace891b3bc741eeb4e2385eb45357548ef69ac2'}
+  - {seq: 1, filename: KR4i0016_001.yaml, hash: 'sha256:a9768130852e9d6ce2fefc9f996508687b1c751cd174700bb037a78f6670f310'}
+  - {seq: 2, filename: KR4i0016_002.yaml, hash: 'sha256:1ed0c551f79f822f0a27bb70d97cd424a210d10410a9752146de317a58f63428'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4i0016_000.markers.yaml, hash: 'sha256:42fe725ce1befc727ce7c22a994f884831af9246114b05012ff2874e8b5dbcb5'}
+  - {seq: 1, role: markers, filename: assets/KR4i0016_001.markers.yaml, hash: 'sha256:fdeff22b8b2334caf43d3f99192ef3ba5050249b39f5b5d81e0234edbdbe34f8'}
+  - {seq: 2, role: markers, filename: assets/KR4i0016_002.markers.yaml, hash: 'sha256:3da475152cd0221ad1f58a5ff0525266eb50db89071b5bf90162da43ae477a10'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4i0016_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 277
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR4i0016_WYG_000-3a
+    span:
+    - body
+    - 277
+    - 826
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4i0016_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 4488
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4i0016_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 5050
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:dc9fb1d89933dbb47493ebb8f406d7925885a849487b154f75edf9a2ce4ada88
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
